@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sagar-srivastava.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=AI+and+Backend+Engineering;LLM+Integration+and+Hybrid+RAG;Computer+Vision+and+Cloud+Infrastructure" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=AI+and+Backend+Engineering+at+EY;LLM+Integration+and+Hybrid+RAG;Computer+Vision+and+Cloud+Infrastructure" alt="Typing SVG" />
   </a>
 </p>
 
@@ -15,11 +15,10 @@
 
 ---
 
-I build backend and AI systems, with a focus on API design, LLM integration, hybrid retrieval, and cloud infrastructure.
+I work on **AI and backend engineering at EY**, with a focus on API design, LLM integration, hybrid retrieval, and Azure infrastructure.
 
 - **GolfWiz.ai** · Built backend and computer vision systems for golf swing analysis, including pose estimation, 3D pose reconstruction, and swing tracing.
 - 🔬 **Research** — Arbitrary-shaped scene text detection (87.6% F-score) and GANs for facial de-identification at IIT (BHU)
-- 🎨 **Previously** — KeshcutAI: virtual try-on with Stable Diffusion + LoRA and template-based pose alignment
 - 📫 **Reach me** — [sagar.sriv.47@gmail.com](mailto:sagar.sriv.47@gmail.com)
 
 ---
@@ -59,7 +58,6 @@ Work I've contributed to outside my own repos. Commit counts are mine.
 | :--- | :--- | ---: |
 | **[AllWell](https://github.com/lochanchugh/AllWell)** · Swift | On-device AI wellness companion for macOS & iOS | 24 |
 | **HealthyMode** · Swift *(private)* | Health-tracking companion app | 22 |
-| **Virtual Hair Try-On** · Python *(private)* | Stable Diffusion + LoRA try-on with template-based pose alignment — the KeshcutAI work | 31 |
 
 <sub>Repos marked *private* belong to their owners, so there's no public link to give. They show up in my contribution graph rather than as repositories.</sub>
 
