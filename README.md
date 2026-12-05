@@ -23,13 +23,6 @@ I work on **AI and backend engineering at EY**, with a focus on API design, LLM 
 
 ---
 
-## Featured Projects
-
-<a href="https://github.com/Frozensun47/GoHonest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Frozensun47&amp;repo=GoHonest&amp;theme=github_dark&amp;hide_border=true" alt="GoHonest repository card" /></a>
-<a href="https://github.com/lochanchugh/AllWell"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lochanchugh&amp;repo=AllWell&amp;theme=github_dark&amp;hide_border=true" alt="AllWell repository card" /></a>
-
-[Explore all repositories](https://github.com/Frozensun47?tab=repositories)
-
 ## Writing & Research
 
 I write about AI, backend engineering, and system architecture. [Read my writing on Medium](https://sagar-srivastava.medium.com/).
@@ -49,17 +42,6 @@ flowchart TD
     D --> E
     E --> F["Docker, Kubernetes, CI/CD, and observability"]
 ```
-
-## 🤝 Selected Collaborations
-
-Work I've contributed to outside my own repos. Commit counts are mine.
-
-| Project | Role | Commits |
-| :--- | :--- | ---: |
-| **[AllWell](https://github.com/lochanchugh/AllWell)** · Swift | On-device AI wellness companion for macOS & iOS | 24 |
-| **HealthyMode** · Swift *(private)* | Health-tracking companion app | 22 |
-
-<sub>Repos marked *private* belong to their owners, so there's no public link to give. They show up in my contribution graph rather than as repositories.</sub>
 
 ## 🛠 Tech Stack
 
