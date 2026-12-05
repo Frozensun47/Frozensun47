@@ -1,0 +1,23 @@
+name: Latest Medium Articles
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-medium
+
+jobs:
+  update-blog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          max_post_count: "5"
+          feed_list: "https://medium.com/feed/@sagar-srivastava"
+          commit_message: "docs: update latest articles"
