@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sagar-srivastava.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Computer+Vision+%2F+ML+Engineer+%40+GolfWiz.ai;Vision+Transformers%2C+pose+estimation%2C+video+at+scale;FastAPI+%2B+Kubernetes+%2B+AWS+in+production;IIT+(BHU)+Varanasi+%2724" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=AI+and+Backend+Engineering;LLM+Integration+and+Hybrid+RAG;Computer+Vision+and+Cloud+Infrastructure" alt="Typing SVG" />
   </a>
 </p>
 
@@ -15,14 +15,41 @@
 
 ---
 
-I build **end-to-end computer vision systems** — from training custom Vision Transformers to running them behind autoscaling Kubernetes clusters. Right now I lead the backend and AI architecture for a professional-grade golf swing analysis platform.
+I build backend and AI systems, with a focus on API design, LLM integration, hybrid retrieval, and cloud infrastructure.
 
-- 🏌️ **Currently** — CV/ML Engineer at [GolfWiz.ai](https://golfwiz.ai), owning the analysis pipeline end to end
+- **GolfWiz.ai** · Built backend and computer vision systems for golf swing analysis, including pose estimation, 3D pose reconstruction, and swing tracing.
 - 🔬 **Research** — Arbitrary-shaped scene text detection (87.6% F-score) and GANs for facial de-identification at IIT (BHU)
 - 🎨 **Previously** — KeshcutAI: virtual try-on with Stable Diffusion + LoRA and template-based pose alignment
 - 📫 **Reach me** — [sagar.sriv.47@gmail.com](mailto:sagar.sriv.47@gmail.com)
 
 ---
+
+## Featured Projects
+
+<a href="https://github.com/Frozensun47/GoHonest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Frozensun47&amp;repo=GoHonest&amp;theme=github_dark&amp;hide_border=true" alt="GoHonest repository card" /></a>
+<a href="https://github.com/lochanchugh/AllWell"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lochanchugh&amp;repo=AllWell&amp;theme=github_dark&amp;hide_border=true" alt="AllWell repository card" /></a>
+
+[Explore all repositories](https://github.com/Frozensun47?tab=repositories)
+
+## Writing & Research
+
+I write about AI, backend engineering, and system architecture. [Read my writing on Medium](https://sagar-srivastava.medium.com/).
+
+<!-- BLOG-POST-LIST:START -->
+- [“The Riemann Hypothesis” A new era begins !](https://sagar-srivastava.medium.com/the-riemann-hypothesis-a-new-era-begins-e46da9962de2)
+<!-- BLOG-POST-LIST:END -->
+
+## Engineering Ecosystem
+
+```mermaid
+flowchart TD
+    A["Web, mobile, and enterprise apps"] --> B["Backend and APIs"]
+    B --> C["LLMs, hybrid RAG, and computer vision"]
+    B --> D["PostgreSQL, Redis, and object storage"]
+    C --> E["Azure and AWS"]
+    D --> E
+    E --> F["Docker, Kubernetes, CI/CD, and observability"]
+```
 
 ## 🤝 Selected Collaborations
 
@@ -97,6 +124,22 @@ Work I've contributed to outside my own repos. Commit counts are mine.
 </sub></p>
 
 ---
+
+## Contribution Journey
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frozensun47/Frozensun47/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Frozensun47/Frozensun47/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Frozensun47/Frozensun47/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+## GitHub Achievements
+
+<p align="center">
+  <img alt="GitHub achievement trophies" src="https://github-profile-trophy.vercel.app/?username=Frozensun47&amp;theme=algolia&amp;no-frame=true&amp;no-bg=true&amp;column=4&amp;margin-w=12&amp;margin-h=12" />
+</p>
 
 ## 🏆 Education & Achievements
 
